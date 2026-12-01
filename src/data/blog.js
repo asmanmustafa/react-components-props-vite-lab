@@ -1,29 +1,31 @@
-import logo from "../assets/logo";
+import portrait from "../assets/alex-morgan.jpg";
 
 const blogData = {
-  name: "Underreacted",
-  image: logo,
-  about: "A blog about learning React",
+  name: "The Daily Notebook",
+  image: portrait,
+  about:
+    "I'm Alex Morgan, a software engineer writing about React, design systems, and the small decisions that make interfaces feel alive. Welcome to my corner of the internet.",
   posts: [
     {
       id: 1,
-      title: "Components 101",
-      date: "December 15, 2020",
-      preview: "Setting up the building blocks of your site",
-      minutes: 5,
+      title: "Getting Started with React",
+      date: "January 10, 2024",
+      preview:
+        "React is a JavaScript library for building user interfaces. In this post we look at components, JSX, and how small pieces of UI fit together.",
     },
     {
       id: 2,
-      title: "React Data Flow",
-      date: "December 11, 2020",
-      preview: "Passing props is never passé",
-      minutes: 15,
+      title: "Understanding Props in React",
+      date: "February 5, 2024",
+      preview:
+        "Props let a parent component pass data down to its children. They are read-only, which keeps the flow of information predictable and easy to debug.",
     },
     {
       id: 3,
-      title: "Function vs Class Components",
-      preview: "React, meet OOJS.",
-      minutes: 47,
+      title: "CSS Modules vs Styled Components",
+      date: "March 15, 2024",
+      preview:
+        "Styling in React can be handled in many ways. Here we compare plain CSS, CSS Modules, and styled-components so you can pick the right tool for a project.",
     },
   ],
 };
