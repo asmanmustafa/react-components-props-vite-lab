@@ -1,10 +1,10 @@
-import portrait from "../assets/alex-morgan.jpg";
+import portrait from "../assets/asman-mustafa.jpg";
 
 const blogData = {
   name: "The Daily Notebook",
   image: portrait,
   about:
-    "I'm Alex Morgan, a software engineer writing about React, design systems, and the small decisions that make interfaces feel alive. Welcome to my corner of the internet.",
+    "I'm Asman Mustafa, a software engineer writing about React, design systems, and the small decisions that make interfaces feel alive. Welcome to my corner of the internet.",
   posts: [
     {
       id: 1,
